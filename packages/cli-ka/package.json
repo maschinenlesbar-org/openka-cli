@@ -27,7 +27,7 @@
     "@maschinenlesbar.org/openka-lib-store": "0.0.1",
     "@maschinenlesbar.org/openka-lib-text": "0.0.1",
     "@maschinenlesbar.org/openka-lib-verify": "0.0.1",
-    "commander": "15.0.0"
+    "commander": "15.1.0"
   },
   "scripts": {
     "test": "node --test $(node -p \"+process.versions.node.split('.')[0] >= 24 ? '--test-timeout=5000' : ''\") dist/test/*.test.js"

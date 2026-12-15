@@ -26,7 +26,7 @@
     "preversion": "echo \"The root has no version. Bump the app: npm run bump -- <patch|minor|major>\" >&2 && exit 1"
   },
   "devDependencies": {
-    "@types/node": "^26.5.1",
+    "@types/node": "^26.6.12",
     "typescript": "7.0.2"
   },
   "license": "AGPL-3.0-or-later",
