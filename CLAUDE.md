@@ -126,6 +126,9 @@ tree, `Usage.md`, `GLOSSARY.md` — so the only files to edit by hand are
 `site/_config.yml` and `site/_data/project.yml`. **When the README's intro changes,
 update the German one in `project.yml` in the same commit.** DEVELOPING.md explains
 the two workspace-specific keys.
+The other files of `site/` are copies: their originals are in `kit/` of the
+`maschinenlesbar-org.github.io` repository, and the site build stops if one was
+edited here.
 
 ## Exit codes
 

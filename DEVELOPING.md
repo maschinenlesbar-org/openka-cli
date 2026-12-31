@@ -1142,8 +1142,12 @@ bundle exec jekyll build # or: npm run serve
 **Nothing on the site is written twice.** The English intro and quick start come from
 `README.md`, the command reference from the built CLI's own commander tree, and
 `Usage.md` and `GLOSSARY.md` become pages. Only two files are repo-specific:
-`_config.yml` and `_data/project.yml` (the access note and the German intro). When
-the README's intro changes, change `project.yml` with it.
+`_config.yml` and `_data/project.yml` (the access note and the German intro).
+The originals of the others are in `kit/` of the organisation website's repository
+(`maschinenlesbar-org.github.io`): change them there and copy them into every CLI
+with `node kit/sync.mjs`. `site/kit.json` holds the kit's version and the
+checksums; the site build stops if a shared file was edited here. When the
+README's intro changes, change `project.yml` with it.
 
 **This repository is a workspace, and the kit was written for a single package.**
 Two facts that used to be hard-coded are now named in `_config.yml`, defaulting to
