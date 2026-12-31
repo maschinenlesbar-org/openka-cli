@@ -1,0 +1,16 @@
+{
+  "repo": "openka-cli",
+  "bin": "ka",
+  "example": "ka sync --source berlin --since 2026-01-01 --limit 5",
+  "documents": "bundestag.de",
+  "de": {
+    "title": "Kleine Anfragen aus Bundestag und Landtagen",
+    "by": "17 Parlamente",
+    "text": "`ka` holt Anfragen dort, wo das jeweilige Parlament sie veröffentlicht, liest Frage und Antwort aus dem PDF und speichert beides in einem einheitlichen Format. Was es nicht sicher lesen kann, lässt es leer und kennzeichnet es."
+  },
+  "en": {
+    "title": "Written questions from the Bundestag and the state parliaments",
+    "by": "17 parliaments",
+    "text": "`ka` fetches questions from where each parliament publishes them, reads question and answer from the PDF and stores both in one format. What it cannot read reliably it leaves empty and marks."
+  }
+}
