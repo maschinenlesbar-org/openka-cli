@@ -120,7 +120,7 @@ You may **not** without asking:
 
 ## The website
 
-`site/` is the shared bilingual Jekyll kit, built by `docs.yml` on a `v*` tag. Its
+`site/` is the shared bilingual Jekyll kit, built by `docs.yml` on a `v*` tag and when `site/` or `typedoc.json` changes on `main`. Its
 content is generated from the repository — README intro, the built CLI's command
 tree, `Usage.md`, `GLOSSARY.md` — so the only files to edit by hand are
 `site/_config.yml` and `site/_data/project.yml`. **When the README's intro changes,

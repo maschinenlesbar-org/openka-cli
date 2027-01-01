@@ -1122,7 +1122,7 @@ golden behind, so the next one cannot undo it.
 The website — <https://maschinenlesbar.org/openka-cli/> in English and
 <https://maschinenlesbar.org/openka-cli/de/> in German — is built from `site/` with
 [Jekyll](https://jekyllrb.com/) and one [banira](https://sebs.github.io/banira/) web component,
-and deployed by `docs.yml` together with the TypeDoc API reference under `/api/`. The command
+and deployed by `docs.yml` together with the TypeDoc API reference under `/api/`; `typedoc.json` has its link back to the website. The command
 reference is read from the built CLI (`site/scripts/cli-reference.mjs`), the documents are
 `Usage.md`, `EXAMPLE.md` and `GLOSSARY.md` with their German versions, where they exist.
 
